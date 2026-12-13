@@ -37,6 +37,12 @@ d. CFA part 1 covers basics of finance, and has some overlap with FRM curriculum
     rel="noopener noreferrer">
     Books compiled from various resources</a>, on all things related to finance. Mentions what the book is about, and a short why to read this book. As time is precious, and reading books requires a lot of effort (given that I'll purchase a hard copy), this helps to set up a priority list.
 
+### Courses undertaken
+- <a href="../courses/nptel-ifm" 
+    target="_blank" 
+    rel="noopener noreferrer">
+    NPTEL course on International Financial Management</a>, forex, interest rates and how money moves around the economy. Scored amoung the top 2% learners, out of 800 people.
+
 ### Quant Finance / Financial Engineering
 - <a href="./quant-finance/starters" 
     target="_blank" 

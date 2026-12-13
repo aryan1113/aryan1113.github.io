@@ -123,4 +123,9 @@ To be used as a refresher, interview prep, or just to gloss around
     rel="noopener noreferrer">
     Stock Price Regressor at IITK</a> 
 
+### Course Reviews
+- <a href="../courses/nptel-deep-learning" 
+    target="_blank" 
+    rel="noopener noreferrer">
+    NPTEL Deep Learning review</a>, with dates and scores
 
