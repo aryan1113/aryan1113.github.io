@@ -65,6 +65,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </script>
 
 - [Watch List for 2026](#WatchList2026)
+- [Series from 2026](#Series2026)
 - [Watch List for 2025](#WatchList2025)
 - [Watch List for 2024](#WatchList2024)
 - [Series from 2024](#Series2024)
@@ -80,6 +81,48 @@ document.addEventListener("DOMContentLoaded", function() {
 
 ## Watch List 2026
 
+### The Odyssey
+- **Rating**: ★★★★☆ 9
+- **Genre**: Action
+- **Date** : 26 July 2026
+- **Brief Review**: 
+The visuals were amazing, great storytelling paired with a strong immersive audio set.
+Probably one of the best movies I've seen in a theatre, great pacing.
+
+### Voicenotes for Isabelle
+- **Rating**: ★★★☆☆ 6
+- **Genre**: Romance
+- **Date** : 25 July 2026
+- **Brief Review**: 
+interesting story to begin with, but would need to see the film through to fully unfurl the story, looks promising and a bit rocky on the emotional front, curiosity drives me.
+Update, did finish this through, feel-good movie, thoda cringe and stereotypical in the end, where they setup a cart near a concert for hippies.
+I'm happy they didn't force a connection between the two lead roles tho.
+
+### Angry Birds 2016
+- **Rating**: ★★★★☆ 9
+- **Genre**: Comedy
+- **Date** : 22 June 2026
+- **Brief Review**: 
+Loved the storytelling, especially the weird battle cries, great rewatchability. Love how Red and Mighty Eagle both have an arc.
+
+### In the Name of the Father 1993
+- **Rating**: ★★★★☆ 8
+- **Genre**: Drama
+- **Date** : 21 June 2026
+- **Brief Review**: 
+Saw this with no context in what this was going to be.
+Very strong storytelling and pacing, love how scenes connect and the story unfurls, you cannot wrap your head around for quite some time.
+Love the scene where as a sign of respect they have a burning paper shower. Goes a long way to show how one mistake could turn your life around (reference to the end of the movie haha).
+But yes, definitely not the kind I would watch online, would need to have company to see this.
+
+### The Devil Wears Prada 2
+- **Rating**: ★★★☆☆ 6
+- **Genre**: Drama
+- **Date** : 24 May 2026
+- **Brief Review**: 
+Well definitely not my forte, missed a lot of technicalities, but wrong on my part to expect a drama to have this.
+
+
 ### Lets Be Cops 2014
 - **Rating**: ★★★★☆ 9
 - **Genre**: Comedy
@@ -88,7 +131,7 @@ document.addEventListener("DOMContentLoaded", function() {
 Goated, has everything you would expect of a comedy movie. Has the token courageous cop, the corrupt cop, the love interest, the weird protagonist.
 Plus, one of the protagonists is from 'White chicks', very predictable arc of two best friends having a fight and then bond over the troubling times.
 Bit cliche, but sure can ignore those. Great ending, has a lot of callbacks
-        
+
 ### Arrival 2016
 - **Rating**: ★★★☆☆ 7
 - **Genre**: Sci-Fi
@@ -106,6 +149,32 @@ Had a couple of token characters which lacked depth, but well I wasn't expecting
 Great storytelling, loved how they potrayed rocky. Amped up my understanding of why humans seek companionship.
 Visuals were quite appealing, although I feel I might have lost all appreciation for art. 
 Few loopholes, but definately can let go of it, the story is quite captivating. Even with very limited words and expressions, rocky does a beautiful job.
+
+<hr style="border:2px solid gray">
+
+<div id="Series2026"></div>
+
+## Series from 2026
+
+### Loki S1-S2
+- **Rating**: ★★★★☆ 9
+- **Genre**: Sci-Fi
+- **Date** : 6-13 December 2026
+- **Brief Review**: 
+Well Shrivastava casually mentioned that we should watch this, Divyansh hadn't seen this either, and I only rememebered seeing the first few episodes post which I gave up because I couldn't wait for a week for the story to continue.
+Pretty strong story, with a bit over the top (or well Divyansh did argue against calling this overacting, as they just did what they were paid for haaha).
+S2 was a bit paced, felt they could break it down into another season, and they were rushing at the end to just get done with the script, compared to S1 where the plot moves slowly.
+
+### The Boys S1-4
+- **Rating**: ★★★★☆ 8
+- **Genre**: Sci-Fi
+- **Date** : March 2026
+- **Brief Review**: 
+Did cover most of these with Divyansh and Shrivastava, I did not pay close attention tho, as I would jump into the kitchen to get a tadka done, or hop for a quick call. Lovely storytelling, quite captivating.
+I did manage to skip a few episodes as I went to Mahajan's, but got a quick revision in like 10mins lmao.
+Decent watch, I'm still uncertain on how I could watch a web-series on my own.
+
+<hr style="border:2px solid gray">
 
 <div id="WatchList2025"></div>
 

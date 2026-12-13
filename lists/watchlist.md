@@ -16,7 +16,17 @@ description: movies I have watched or plan to watch
 
 ## 2026 watchlist
 1. Idiocracy 2006
-2. The Big Short 2015, cause credit swaps seem interesting
+1. The Big Short 2015, cause credit swaps seem interesting
+1. Shahid, 2012
+1. Harishchandrachi Factory 2009
+1. Kaalapani 1996
+1. Hridayam 2022
+1. Ohm Shaanthi Oshaana
+1. Dear You Chinese 
+1. How To Lose A Guy in 10 Days
+1. The Notebook
+1. Modern Love: Mumbai, has Ranveer Brar the chef woah
+1. Off Campus, Amazon Prime
 
 ## 2025 watchlist
 

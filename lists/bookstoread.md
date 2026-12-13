@@ -56,11 +56,22 @@ Well, reading about perspectives is fun
 4. Piyush Goyal  (whenever releases)
 5. Suresh Prabhu (whenever releases)
 6. A Fly on the RBI Wall
+7. I Dared to Dial Differently [link](https://www.amazon.in/Dared-Dial-Differently-Insiders-Governance/dp/9357316876)
+8. English, August by Upamanyu Chatterjee
 
 <div id="business"></div>
 <hr style="border:1px solid gray">
 (╯°□°）╯ ︵ ┻━┻ <br>
 tableflip as a line break
+
+<h2>
+Business focused, but has applications far and wide
+</h2>
+
+1. How to Measure Anything Workbook: Finding the Value of Intangibles in Business
+1. Elephants and Cheetahs: The Beauty of Operations
+
+
 
 <h2>
 Understanding Entrepreneurship
