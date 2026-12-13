@@ -46,7 +46,7 @@ description: A personal travel log, incomplete for obvious reasons
 - <a href="https://guide.thebangaloreguy.com/" target="_blank" rel="noopener noreferrer">Bangalore, by someone random on the internet</a>
 
 <hr style="border:1px solid gray">
-(¯`·._.·(¯`·._.· another line break ·._.·´¯)·._.·´¯) <br>
+<p>(¯`·._.·(¯`·._.· another line break ·._.·´¯)·._.·´¯)</p>
 
 Might also be interested in :
 

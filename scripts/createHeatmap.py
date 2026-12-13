@@ -14,9 +14,16 @@ def parse_movie_dates(file_path='./media/rating.md'):
     :return: List of dates when movies were watched
     """
     dates = []
+    in_series = False
     logging.info(f"Attempting to read data from: {file_path}")
     with open(file_path, 'r', encoding='utf-8') as file:
         for line in file:
+            # Series sections are skipped: episode/season counts vary too much to compare with movies
+            if line.startswith("## "):
+                in_series = "series" in line.lower()
+                continue
+            if in_series:
+                continue
             # Look for the line that starts with "- **Date** : "
             if line.strip().startswith("- **Date** : "):
                 # Extract the date by removing the prefix
@@ -91,7 +98,7 @@ def create_yearly_monthly_heatmap(dates, years=None):
     # Replace month numbers with month names
     month_names = [calendar.month_abbr[i] for i in range(1, 13)]
     plt.xticks(ticks=np.arange(12) + 0.5, labels=month_names, rotation=45, fontsize=14)
-    plt.yticks(fontsize=14)
+    plt.yticks(ticks=np.arange(len(heatmap_data)) + 0.5, labels=[f"{y} ({int(t)})" for y, t in heatmap_data.sum(axis=1).items()], rotation=0, fontsize=14)
     
     # Save the heatmap
     save_filepath = "assets/movieCountbyMonth.png"
@@ -110,7 +117,7 @@ def main():
     movie_dates = parse_movie_dates()
     
     # Create heatmap with latest year on top
-    create_yearly_monthly_heatmap(movie_dates, years=[2025, 2024, 2023])
+    create_yearly_monthly_heatmap(movie_dates, years=[2026, 2025, 2024, 2023])
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO) 
