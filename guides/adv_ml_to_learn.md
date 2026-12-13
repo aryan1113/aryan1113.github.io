@@ -8,8 +8,17 @@ tags: [machine-learning, study-plan, advanced]
 description: Couple of topics I didn't surface through at my time at IIIT Jabalpur
 --- 
 
+During my undergrad, I did not hover around much, stuck to basics partially due to a lack of a support group / cohort to work with and partially due to poor course selection (entire curriculum that had some overlap with Machine Learning covered the same select topics, leading to redundant semesters).
 
-Here is a (not comprehensive) list of topics I didn't go through during my undergrad, but it all seems super intriguing for me.
+Well now that I have the liberty to read and learn, with the safety net of a full time job, here are some topics I would like to cover (optimistically) in the next few quarters, building a wider base with quite a bit of rigour.
+
+* Table of Contents
+{:toc}
+
+
+## Academic Topics
+
+Here is a (not comprehensive) list of topics that all seemed super intriguing for me back in my undergrad.
 
 ### CS726 Advanced ML IITB
 - probabilistics graphical models (directed and undirected), 
