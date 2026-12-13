@@ -2,43 +2,33 @@
 last_modified: 2026-01-03T22:43:13+05:30
 layout: default
 published : true
-title: procastinating :)
+title: procrastinating :)
 permalink: /lists/travelwishlist/  
 description: A personal travel log, incomplete for obvious reasons
 --- 
 
-<h3> Head over to </h3>
-- [Aise hi, some scenic places](#general)
-- [Compiled by Mahajan](#mahajan)
-- [Some scenic train journeys](#train)
-- [How To Roam Around Cities](#cityGuide)
+### Head over to
+{:.no_toc}
 
-<div id="general"></div>
+* Table of Contents
+{:toc}
 
-<h2>
-Generic Places
-</h2>
+## Generic Places
 
 - Rajouri district in J&K
 - Pench National Park in MP
 - Orchha, Madhya Pradesh 
 
-<div id="mahajan"></div>
+## Compiled by Mahajan
 
-<h2>
-Compiled by Mahajan
-</h2>
+### Around Kashmir
+- <a href="https://maps.app.goo.gl/wUwwuwWY6hA924pj9" target="_blank" rel="noopener noreferrer">Kokernag Spring</a>
+- <a href="https://maps.app.goo.gl/MhU6epPrj7PHdisp6" target="_blank" rel="noopener noreferrer">Sinthan Top</a>
+- <a href="https://maps.app.goo.gl/97sQGrQmdrfAZDXo6" target="_blank" rel="noopener noreferrer">Verinag Spring</a>
 
-<h3> Around Kashmir </h3>
-- Kokernag Spring https://maps.app.goo.gl/wUwwuwWY6hA924pj9 
-- Sinthan Top https://maps.app.goo.gl/MhU6epPrj7PHdisp6 
-- Verinag Spring https://maps.app.goo.gl/97sQGrQmdrfAZDXo6 
+<hr style="border:1px solid gray">
 
-<div id="train"></div>
-
-<h2>
-Scenic Train Journeys
-</h2>
+## Scenic Train Journeys
 
 1. Rameswaram , Tamil Nadu
 2. Kalka-Shimla
@@ -50,22 +40,17 @@ Scenic Train Journeys
 8. Jammu - Srinagar
 9. Cape Sounion Greece
 
-<div id="cityGuide"></div>
+## Guides to cover cities
 
-<h2>
-Guides to cover cities 
-</h2>
-Penned by others, not sure of how useful these are
-- <a href="https://guide.thebangaloreguy.com/" target="_blank" rel="noopener noreferrer">Bangalore Guide</a>
+- <a href="{{ site.baseurl }}/travelguides/mumbai/" target="_blank" rel="noopener noreferrer">Mumbai Travel Guide</a>, written by me :)
+- <a href="https://guide.thebangaloreguy.com/" target="_blank" rel="noopener noreferrer">Bangalore, by someone random on the internet</a>
 
 <hr style="border:1px solid gray">
 (¯`·._.·(¯`·._.· another line break ·._.·´¯)·._.·´¯) <br>
 
-<div id="travelGuide"></div>
-
 Might also be interested in :
-<h2>
-Travel Guides, for places I've been to
-</h2> 
-- <a href="{{ site.baseurl }}/travelguides/mumbai/" target="_blank" rel="noopener noreferrer">Mumbai Travel Guide</a>, written by me :)
+
+## Travel Guides, for places I've been to
+
 - <a href="{{ site.baseurl }}/travelguides/pachmarhi/" target="_blank" rel="noopener noreferrer">Pachmarhi, Hill Station near Jabalpur</a>
+- <a href="{{ site.baseurl }}/travelguides/dwarka-somnath/" target="_blank" rel="noopener noreferrer">Rajkot, Somnath and Dwarka, temple circuit in Saurashtra, Gujrat</a>
